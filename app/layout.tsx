@@ -14,6 +14,10 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: 'CyberClean — System Optimization, Redefined',
+  icons: {
+    icon: '/logo.png',
+    apple: '/logo.png',
+  },
   description: 'Công cụ dọn dẹp & tối ưu hiệu năng thế hệ mới cho Windows & Linux. Giao diện cyberpunk, quét bảo mật AI-powered, Game Mode thông minh. Không thu thập dữ liệu. Mã nguồn mở.',
   keywords: ['system cleaner', 'performance optimizer', 'windows cleaner', 'linux cleaner', 'disk cleanup', 'security scanner', 'game mode', 'ram optimizer'],
   authors: [{ name: 'vuphitung', url: 'https://github.com/vuphitung' }],
